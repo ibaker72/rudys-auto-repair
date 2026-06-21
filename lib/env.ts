@@ -13,8 +13,8 @@ export const env = {
   supabaseServiceRoleKey: process.env.SUPABASE_SERVICE_ROLE_KEY || "",
 
   resendApiKey: process.env.RESEND_API_KEY || "",
-  resendFromEmail: process.env.RESEND_FROM_EMAIL || "service@rudysautorepair.com",
-  ownerEmail: process.env.OWNER_EMAIL || "owner@rudysautorepair.com",
+  resendFromEmail: process.env.RESEND_FROM_EMAIL || "service@rudyautorepair.com",
+  ownerEmail: process.env.OWNER_EMAIL || "owner@rudyautorepair.com",
 
   smsEnabled: process.env.SMS_ENABLED === "true",
   twilioAccountSid: process.env.TWILIO_ACCOUNT_SID || "",

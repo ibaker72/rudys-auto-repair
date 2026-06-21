@@ -27,7 +27,7 @@ export const RUDYS: BusinessConfig = {
   },
   phone: process.env.NEXT_PUBLIC_RUDYS_PHONE || "(973) 555-0142",
   phoneRaw: (process.env.NEXT_PUBLIC_RUDYS_PHONE || "(973) 555-0142").replace(/[^\d]/g, ""),
-  email: process.env.NEXT_PUBLIC_RUDYS_EMAIL || "service@rudysautorepair.com",
+  email: process.env.NEXT_PUBLIC_RUDYS_EMAIL || "service@rudyautorepair.com",
   hours: [
     { day: "Monday", open: "8:00 AM", close: "6:00 PM" },
     { day: "Tuesday", open: "8:00 AM", close: "6:00 PM" },
